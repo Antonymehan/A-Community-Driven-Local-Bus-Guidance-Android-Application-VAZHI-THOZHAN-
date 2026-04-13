@@ -1,0 +1,209 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.vazhithozhan"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:5:5-67
+11-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:5:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.13.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\31e9f69cf21860070468fb2cfacfd433\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.vazhithozhan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.13.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\31e9f69cf21860070468fb2cfacfd433\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.13.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\31e9f69cf21860070468fb2cfacfd433\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.vazhithozhan.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.13.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\31e9f69cf21860070468fb2cfacfd433\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\31e9f69cf21860070468fb2cfacfd433\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:7:5-69:19
+20        android:allowBackup="true"
+20-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:8:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.13.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\31e9f69cf21860070468fb2cfacfd433\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+24        android:icon="@drawable/ic_bus_logo"
+24-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:9:9-45
+25        android:label="@string/app_name"
+25-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:10:9-41
+26        android:roundIcon="@drawable/ic_bus_logo"
+26-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:11:9-50
+27        android:supportsRtl="true"
+27-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:12:9-35
+28        android:testOnly="true"
+29        android:theme="@style/AppTheme" >
+29-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:13:9-40
+30
+31        <!-- Splash — launcher entry point -->
+32        <activity
+32-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:16:9-25:20
+33            android:name="com.vazhithozhan.SplashActivity"
+33-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:17:13-43
+34            android:exported="true"
+34-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:19:13-36
+35            android:screenOrientation="portrait"
+35-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:20:13-49
+36            android:theme="@style/SplashTheme" >
+36-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:18:13-47
+37            <intent-filter>
+37-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:21:13-24:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:22:17-69
+38-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:22:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:23:17-77
+40-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:23:27-74
+41            </intent-filter>
+42        </activity>
+43
+44        <!-- Main screen (tabs) -->
+45        <activity
+45-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:28:9-32:58
+46            android:name="com.vazhithozhan.MainActivity"
+46-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:29:13-41
+47            android:exported="false"
+47-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:31:13-37
+48            android:screenOrientation="portrait"
+48-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:30:13-49
+49            android:windowSoftInputMode="adjustResize" />
+49-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:32:13-55
+50
+51        <!-- Search results -->
+52        <activity
+52-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:35:9-44:20
+53            android:name="com.vazhithozhan.SearchResultsActivity"
+53-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:36:13-50
+54            android:exported="false"
+54-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:38:13-37
+55            android:parentActivityName="com.vazhithozhan.MainActivity"
+55-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:39:13-55
+56            android:screenOrientation="portrait"
+56-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:37:13-49
+57            android:windowSoftInputMode="adjustResize" >
+57-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:40:13-55
+58            <meta-data
+58-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:41:13-43:49
+59                android:name="android.support.PARENT_ACTIVITY"
+59-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:42:17-63
+60                android:value=".MainActivity" />
+60-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:43:17-46
+61        </activity>
+62
+63        <!-- Saved bus timings -->
+64        <activity
+64-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:47:9-55:20
+65            android:name="com.vazhithozhan.SavedTimingsActivity"
+65-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:48:13-49
+66            android:exported="false"
+66-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:50:13-37
+67            android:parentActivityName="com.vazhithozhan.MainActivity"
+67-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:51:13-55
+68            android:screenOrientation="portrait" >
+68-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:49:13-49
+69            <meta-data
+69-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:41:13-43:49
+70                android:name="android.support.PARENT_ACTIVITY"
+70-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:42:17-63
+71                android:value=".MainActivity" />
+71-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:43:17-46
+72        </activity>
+73
+74        <!-- Chat / feedback -->
+75        <activity
+75-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:58:9-67:20
+76            android:name="com.vazhithozhan.ChatActivity"
+76-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:59:13-41
+77            android:exported="false"
+77-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:61:13-37
+78            android:parentActivityName="com.vazhithozhan.MainActivity"
+78-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:63:13-55
+79            android:screenOrientation="portrait"
+79-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:60:13-49
+80            android:windowSoftInputMode="adjustResize" >
+80-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:62:13-55
+81            <meta-data
+81-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:41:13-43:49
+82                android:name="android.support.PARENT_ACTIVITY"
+82-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:42:17-63
+83                android:value=".MainActivity" />
+83-->C:\Users\Antony Mehan\Downloads\VazhiThozhan\VazhiThozhan\app\src\main\AndroidManifest.xml:43:17-46
+84        </activity>
+85
+86        <provider
+86-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\eadc53e4f4275cd226c14e63d4453cdb\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+87            android:name="androidx.startup.InitializationProvider"
+87-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\eadc53e4f4275cd226c14e63d4453cdb\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+88            android:authorities="com.vazhithozhan.androidx-startup"
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\eadc53e4f4275cd226c14e63d4453cdb\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+89            android:exported="false" >
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\eadc53e4f4275cd226c14e63d4453cdb\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+90            <meta-data
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\eadc53e4f4275cd226c14e63d4453cdb\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+91                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\eadc53e4f4275cd226c14e63d4453cdb\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+92                android:value="androidx.startup" />
+92-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\eadc53e4f4275cd226c14e63d4453cdb\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+93            <meta-data
+93-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\bcc7980f8dc9939695069c7ddbfc6ab7\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+94                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+94-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\bcc7980f8dc9939695069c7ddbfc6ab7\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+95                android:value="androidx.startup" />
+95-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\bcc7980f8dc9939695069c7ddbfc6ab7\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+96            <meta-data
+96-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+97                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+97-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+98                android:value="androidx.startup" />
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+99        </provider>
+100
+101        <receiver
+101-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+102            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+102-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+103            android:directBootAware="false"
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+104            android:enabled="true"
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+105            android:exported="true"
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+106            android:permission="android.permission.DUMP" >
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+107            <intent-filter>
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+108                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+109            </intent-filter>
+110            <intent-filter>
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+111                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+112            </intent-filter>
+113            <intent-filter>
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+114                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+115            </intent-filter>
+116            <intent-filter>
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+117                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+117-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Antony Mehan\.gradle\caches\9.0-milestone-1\transforms\a85a9ea9bece24a223fb3f6496d7b25c\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+118            </intent-filter>
+119        </receiver>
+120    </application>
+121
+122</manifest>

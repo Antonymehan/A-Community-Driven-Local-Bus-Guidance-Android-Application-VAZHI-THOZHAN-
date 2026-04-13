@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Vazhi Thozhan</string>
+    <string name="local_bus_guide">Local Bus Guide</string>
+    <string name="government_buses">GOVERNMENT BUSES</string>
+    <string name="private_buses">PRIVATE BUSES</string>
+    <string name="from_government_stop">From (Government Stop)</string>
+    <string name="from_private_stop">From (Private Stop)</string>
+    <string name="to_destination_stop">To (Destination Stop)</string>
+    <string name="find_government_buses">FIND GOVERNMENT BUSES</string>
+    <string name="find_private_buses">FIND PRIVATE BUSES</string>
+    <string name="search_results">Search results</string>
+    <string name="all_dates">All Dates</string>
+    <string name="refresh">Refresh</string>
+    <string name="saved_bus_timings">Saved Bus Timings</string>
+    <string name="refresh_routes">Refresh Routes</string>
+    <string name="travel_tips">Travel Tips</string>
+    <string name="about_us">About us</string>
+    <string name="vazhi_thozhan">VAZHI THOZHAN</string>
+    <string name="tell_experience">Tell us your Experience</string>
+    <string name="all_days">All Days</string>
+    <string name="smtwtfs">S M T W T F S</string>
+</resources>

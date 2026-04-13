@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+
+    <!-- Sun rays (yellow) -->
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M62,85 L50,72"/>
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M55,95 L40,90"/>
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M55,108 L40,110"/>
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M62,118 L52,130"/>
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M70,125 L65,140"/>
+
+    <!-- Sun arc -->
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="4"
+        android:fillColor="@android:color/transparent"
+        android:strokeLineCap="round"
+        android:pathData="M62,105 A30,30 0 0,1 98,80"/>
+
+    <!-- Bus body (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,95 L170,95 Q178,95 178,103 L178,140 Q178,148 170,148 L85,148 Q77,148 77,140 L77,103 Q77,95 85,95 Z"/>
+
+    <!-- Bus windshield -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M152,100 L168,100 L168,118 L152,118 Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"/>
+
+    <!-- Bus windows -->
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M82,100h20v16h-20z"/>
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M108,100h20v16h-20z"/>
+    <path
+        android:fillColor="#1976D2"
+        android:pathData="M134,100h14v16h-14z"/>
+
+    <!-- Bus door outline -->
+    <path
+        android:fillColor="@android:color/transparent"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:pathData="M82,122h16v22h-16z"/>
+
+    <!-- Horizontal stripe on bus -->
+    <path
+        android:strokeColor="#1976D2"
+        android:strokeWidth="3"
+        android:pathData="M77,120 L178,120"/>
+
+    <!-- Front bumper / nose of bus -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1"
+        android:pathData="M170,103 L185,108 Q190,112 188,118 L178,118 L178,103 Z"/>
+
+    <!-- Headlight -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M180,108h8v6h-8z"/>
+
+    <!-- Road line under bus -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M65,155 L185,155"/>
+
+    <!-- Front wheel -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M160,142a10,10 0 1,0 0,20a10,10 0 1,0 0,-20"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M160,147a5,5 0 1,0 0,10a5,5 0 1,0 0,-10"/>
+
+    <!-- Rear wheel -->
+    <path
+        android:fillColor="#333333"
+        android:pathData="M100,142a10,10 0 1,0 0,20a10,10 0 1,0 0,-20"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M100,147a5,5 0 1,0 0,10a5,5 0 1,0 0,-10"/>
+
+    <!-- App name text below logo -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,175 L58,175 L58,185 L54,185 Z"/>
+
+</vector>

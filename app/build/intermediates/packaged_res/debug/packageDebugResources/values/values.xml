@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FAFAFA</color>
+    <color name="black">#000000</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="days_text">#1565C0</color>
+    <color name="divider">#CAC4D0</color>
+    <color name="duration_text">#99424242</color>
+    <color name="overlay_gray">#80D9D9D9</color>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_navy">#00316E</color>
+    <color name="surface">#FEF7FF</color>
+    <color name="tab_inactive">#49454F</color>
+    <color name="text_hint">#80000000</color>
+    <color name="text_secondary">#424242</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="button_corner_radius">4dp</dimen>
+    <dimen name="card_corner_radius">10dp</dimen>
+    <dimen name="card_elevation">4dp</dimen>
+    <dimen name="chip_corner_radius">18dp</dimen>
+    <dimen name="fab_size">56dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="text_body">12sp</dimen>
+    <dimen name="text_heading">18sp</dimen>
+    <dimen name="text_large">20sp</dimen>
+    <dimen name="text_medium">14sp</dimen>
+    <dimen name="text_small">10sp</dimen>
+    <dimen name="text_title">15sp</dimen>
+    <dimen name="toolbar_height">64dp</dimen>
+    <string name="about_us">About us</string>
+    <string name="all_dates">All Dates</string>
+    <string name="all_days">All Days</string>
+    <string name="app_name">Vazhi Thozhan</string>
+    <string name="find_government_buses">FIND GOVERNMENT BUSES</string>
+    <string name="find_private_buses">FIND PRIVATE BUSES</string>
+    <string name="from_government_stop">From (Government Stop)</string>
+    <string name="from_private_stop">From (Private Stop)</string>
+    <string name="government_buses">GOVERNMENT BUSES</string>
+    <string name="local_bus_guide">Local Bus Guide</string>
+    <string name="private_buses">PRIVATE BUSES</string>
+    <string name="refresh">Refresh</string>
+    <string name="refresh_routes">Refresh Routes</string>
+    <string name="saved_bus_timings">Saved Bus Timings</string>
+    <string name="search_results">Search results</string>
+    <string name="smtwtfs">S M T W T F S</string>
+    <string name="tell_experience">Tell us your Experience</string>
+    <string name="to_destination_stop">To (Destination Stop)</string>
+    <string name="travel_tips">Travel Tips</string>
+    <string name="vazhi_thozhan">VAZHI THOZHAN</string>
+    <style name="AppTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+    <style name="SplashTheme" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:windowBackground">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary</item>
+    </style>
+    <style name="TabLayoutStyle">
+        <item name="tabSelectedTextColor">@color/primary</item>
+        <item name="tabTextColor">@color/tab_inactive</item>
+        <item name="tabIndicatorColor">@color/primary</item>
+        <item name="tabIndicatorHeight">3dp</item>
+        <item name="tabBackground">@color/surface</item>
+        <item name="tabTextAppearance">@style/TabTextAppearance</item>
+    </style>
+    <style name="TabTextAppearance" parent="TextAppearance.Design.Tab">
+        <item name="android:textSize">11sp</item>
+        <item name="textAllCaps">true</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+</resources>

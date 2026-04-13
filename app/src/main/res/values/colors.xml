@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1976D2</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="primary_navy">#00316E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="text_hint">#80000000</color>
+    <color name="text_secondary">#424242</color>
+    <color name="divider">#CAC4D0</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="background">#FAFAFA</color>
+    <color name="surface">#FEF7FF</color>
+    <color name="overlay_gray">#80D9D9D9</color>
+    <color name="tab_inactive">#49454F</color>
+    <color name="days_text">#1565C0</color>
+    <color name="duration_text">#99424242</color>
+</resources>
